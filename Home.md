@@ -22,4 +22,4 @@ If you think there's more we can add to this library which adds to our goal or t
 PRs are welcome! :+1:
 
 [logo-image]: http://res.cloudinary.com/tbking/image/upload/v1490803400/password-validator/logo.png
-[logo-url]: https://tarunbatra.com/password-validator
+[logo-url]: http://tarunbatra.github.io/password-validator
